@@ -1,0 +1,16 @@
+services:
+  pg-typeid-prod:
+    image: ghcr.io/blitss/typeid-pg:latest
+    container_name: pg-typeid-prod
+    environment:
+      - POSTGRES_PASSWORD=pwd
+    ports:
+      - "7654:5432"
+
+  pg-typeid-dev:
+    image: ghcr.io/blitss/typeid-pg:latest
+    container_name: pg-typeid-dev
+    environment:
+      - POSTGRES_PASSWORD=pwd
+    ports:
+      - "7655:5432"
