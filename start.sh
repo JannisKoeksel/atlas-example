@@ -18,5 +18,4 @@ for SERVICE in $SERVICES; do
   done
 done
 
-docker compose exec -T pg-typeid-dev psql -U postgres -c "CREATE EXTENSION typeid;" 
-docker compose exec -T pg-typeid-prod psql -U postgres -c "CREATE EXTENSION typeid;" 
+docker compose exec -T pg-typeid-prod psql -U postgres -c "CREATE EXTENSION typeid;"

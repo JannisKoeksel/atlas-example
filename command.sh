@@ -1,1 +1,1 @@
-atlas schema apply -c file://env.hcl --env "test-env" -u "postgres://postgres:pwd@localhost:7654/postgres?sslmode=disable" --dev-url "postgres://postgres:pwd@localhost:7655/postgres?sslmode=disable" --exclude "*[type=extension]"
+atlas schema apply -c file://env.hcl --env "test-env" -u "postgres://postgres:pwd@localhost:7654/postgres?sslmode=disable"
